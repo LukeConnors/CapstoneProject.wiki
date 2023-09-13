@@ -22,6 +22,7 @@
 * On this page I should see the Deck name the total number of questions and the total number of correct answers and incorrect answers as well as the respective percentages.
 * I should also see a badges earned area where I can see if I earned any unique badges for my profile.
 * I should see two buttons, one to leave a review, and one to return to the decks of that category.
+
 # User Profile Page
 * As an authenticated user I want to be able to view a profile page for my own profile and other users' profiles.
 * On the profile page I should see a profile picture.
