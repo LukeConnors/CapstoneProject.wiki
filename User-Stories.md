@@ -40,3 +40,8 @@
 # Direct Messaging Page
 * As an authenticated user I want to be able to click on another user's profile and hit a button to message that user.
 * On the messaging page I should be able to send a message to the user live, and they should be able to send a user back to me.
+
+# Review Form
+* As an authenticated user I should be able to leave a review on a deck details page of a deck that I have completed.
+* The option to leave a review should be available to me at the end of completing a quiz.
+* On the form I should have an input field for stars and an input field for the review body.
